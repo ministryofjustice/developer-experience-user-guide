@@ -1,36 +1,10 @@
-# Template Documentation Site
+# Developer Experience user guide
 
-[![Ministry of Justice Repository Compliance Badge](https://github-community.service.justice.gov.uk/repository-standards/api/template-documentation-site/badge)](https://github-community.service.justice.gov.uk/repository-standards/template-documentation-site)
+[![Ministry of Justice Repository Compliance Badge](https://github-community.service.justice.gov.uk/repository-standards/api/developer-experience-user-guide/badge)](https://github-community.service.justice.gov.uk/repository-standards/developer-experience-user-guide)
 
-Use this repository to create a documentation site using the Government Digital Service's [tech-docs-gem](https://github.com/alphagov/tech-docs-gem).
+User-facing documentation for services provided by the Ministry of Justice Developer Experience team, built with the Government Digital Service's [tech-docs-gem](https://github.com/alphagov/tech-docs-gem).
 
-This is recommended for MoJ's technical documentation because:
-
-- It uses the [GOV.UK Design System](https://design-system.service.gov.uk/) and makes it consistent with other technical documentation sites, including:
-
-  - [Cloud Platform's user guide](https://user-guide.cloud-platform.service.justice.gov.uk/)
-
-  - [Modernisation Platform's user guide](https://user-guide.modernisation-platform.service.justice.gov.uk/)
-
-  - [MoJ's technical guidance](https://technical-guidance.service.justice.gov.uk/)
-
-  - [Cloud Optimisation & Accountability](https://cloud-optimisation-and-accountability.justice.gov.uk/)
-
-- Technical and non-technical team members can write your documentation using the [‘docs as code’](https://technology.blog.gov.uk/2017/08/25/why-we-use-a-docs-as-code-approach-for-technical-documentation/) approach
-
----
-
-# How to use this template
-
-1. Create a repository using this template ([shortcut](https://github.com/new?template_name=template-documentation-site&template_owner=ministryofjustice))
-
-1. Follow the setup instructions from [ministryofjustice/template-repository](https://github.com/ministryofjustice/template-repository?tab=readme-ov-file#setup-instructions)
-
-1. Remove the legacy technical documentation site
-
-    - `source/legacy-tdt-documentation`
-
-For guidance on using the tech-docs-gem, please refer to the [legacy documentation](https://ministryofjustice.github.io/template-documentation-site/legacy-tdt-documentation).
+Internal-facing documentation and runbooks belong in the [Developer Experience documentation](https://ministryofjustice.github.io/developer-experience-documentation/), not this repository.
 
 # Developing
 
@@ -58,4 +32,6 @@ make link-check
 
 # Publishing
 
-This template includes a GitHub Actions workflow ([`.github/workflows/publish.yml`](.github/workflows/publish.yml)) for publishing to GitHub Pages when merging to `main`.
+This repository includes a GitHub Actions workflow ([`.github/workflows/publish.yml`](.github/workflows/publish.yml)) for publishing to GitHub Pages when merging to `main`.
+
+The site will eventually be served from <https://user-guide.developer-experience.justice.gov.uk/>. Until DNS and the GitHub Pages custom domain are configured, `host` in [`config/tech-docs.yml`](config/tech-docs.yml) uses the default GitHub Pages URL. Update `host` when the custom domain is live.
