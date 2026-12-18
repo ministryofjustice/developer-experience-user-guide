@@ -16,4 +16,4 @@ github_branch: main
 full_service_name: Developer Experience user guide
 show_expiry: true
 show_review_banner: true
-owner_slack_workspace: moj
+owner_slack_workspace: mojdt
