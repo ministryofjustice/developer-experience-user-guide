@@ -1,6 +1,6 @@
 # Developer Experience user guide
 
-[![Ministry of Justice Repository Compliance Badge](https://github-community.service.justice.gov.uk/repository-standards/api/developer-experience-user-guide/badge)](https://github-community.service.justice.gov.uk/repository-standards/developer-experience-user-guide)
+[![Ministry of Justice Repository Compliance Badge](https://github-community.service.justice.gov.uk/repository-standards/api/developer-experience-user-guide/badge)](https://github-community.service.justice.gov.uk/repository-standards/technical-standard/repositories/ministryofjustice/developer-experience-user-guide)
 
 User-facing documentation for services provided by the Ministry of Justice Developer Experience team, built with the Government Digital Service's [tech-docs-gem](https://github.com/alphagov/tech-docs-gem).
 
