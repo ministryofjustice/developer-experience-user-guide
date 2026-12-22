@@ -1,19 +1,21 @@
 ---
 # https://github.com/alphagov/tech-docs-gem/blob/main/example/config/tech-docs.yml
 
-host: https://ministryofjustice.github.io/developer-experience-user-guide
+host: https://user-guide.developer-experience.justice.gov.uk
 show_govuk_logo: false
-service_name: Developer Experience user guide
+service_name: Developer Experience User Guide
 service_link: /
 header_links:
 enable_search: true
+multipage_nav: true
 collapsible_nav: true
-max_toc_heading_level: 3
+# Keep the sidebar page-only: repeated headings can produce broken cross-page anchors.
+max_toc_heading_level: 1
 prevent_indexing: true
 show_contribution_banner: true
 github_repo: ministryofjustice/developer-experience-user-guide
 github_branch: main
-full_service_name: Developer Experience user guide
+full_service_name: Developer Experience User Guide
 show_expiry: true
 show_review_banner: true
 owner_slack_workspace: mojdt

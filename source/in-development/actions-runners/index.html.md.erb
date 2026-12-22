@@ -1,0 +1,30 @@
+---
+title: GitHub Actions Runners
+weight: 30
+last_reviewed_on: 2026-12-22
+review_in: 3 months
+owner_slack: "#developer-experience"
+---
+
+# <%= current_page.data.title %>
+
+**Status: in development.** This service is not available yet, and the details may change.
+
+Developer Experience plans to run self-hosted GitHub Actions runners on AWS. They will give us more visibility and control over the network activity and runtime behaviour of CI/CD workloads, and more choice over the compute that workloads run on.
+
+## What we plan to provide
+
+- Network traffic controlled and observed with AWS Network Firewall and Amazon Route 53 Resolver DNS Firewall.
+- A trial of Wiz Sensor for runtime visibility and controls.
+- AMD64 and ARM64 runners.
+- On-demand or Spot compute, depending on what suits each workload.
+
+## What it will mean for your team
+
+- Your workflows must be compatible with the runner architecture you choose.
+- Spot compute can reduce costs, but interruptions may delay or disrupt workflows.
+- Developer Experience will operate, secure, monitor and update the runners and their infrastructure.
+
+## Find out more
+
+Read the proposed [architecture decision for self-hosted GitHub Actions runners](https://github.com/ministryofjustice/developer-experience/blob/main/docs/architecture/decisions/0003-github-actions-runners-self-hosted.md). You need to be signed in to GitHub as a Ministry of Justice organisation member to view it.

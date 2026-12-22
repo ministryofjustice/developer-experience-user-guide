@@ -1,4 +1,4 @@
-# Developer Experience user guide
+# Developer Experience User Guide
 
 [![Ministry of Justice Repository Compliance Badge](https://github-community.service.justice.gov.uk/repository-standards/api/developer-experience-user-guide/badge)](https://github-community.service.justice.gov.uk/repository-standards/technical-standard/repositories/ministryofjustice/developer-experience-user-guide)
 
