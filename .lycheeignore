@@ -10,3 +10,11 @@ https://user-guide.developer-experience.justice.gov.uk/
 
 # Slack workspaces (require sign-in)
 ^https?://([a-z0-9-]+\.)*slack\.com/
+
+# Internal GitHub repositories (require Ministry of Justice organisation sign-in)
+^https://github\.com/ministryofjustice/octo-access(/|$)
+^https://github\.com/ministryofjustice/developer-experience-github-management(/|$)
+
+# Services that require sign-in
+^https://check-my-copilot-ai-credits-usage\.service\.justice\.gov\.uk/
+^https://intranet\.justice\.gov\.uk/
