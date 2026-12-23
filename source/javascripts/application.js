@@ -24,6 +24,12 @@
   $(function () {
     var currentPath = normalisePath(window.location.pathname)
 
+    // The theme's current-link highlight also only matches exact paths.
+    $('#toc a[href]').filter(function () {
+      var url = new URL($(this).attr('href'), window.location.href)
+      return url.hash === '' && normalisePath(url.pathname) === currentPath
+    }).addClass('toc-link--in-view').attr('aria-current', 'page')
+
     // The theme only matches exact paths, so it misses "/" URLs on GitHub Pages.
     $('#toc > ul > li.collapsible').each(function () {
       var $item = $(this)

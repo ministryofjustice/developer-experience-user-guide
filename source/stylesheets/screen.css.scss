@@ -54,6 +54,11 @@
     }
   }
 
+  // Overrides the theme hiding third-level items on mobile (`.js .toc li li li`).
+  .js .toc .toc-nested.toc-nested--open li {
+    display: block;
+  }
+
   .toc-nested__toggle {
     position: absolute;
     top: 0;

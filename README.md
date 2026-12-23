@@ -33,5 +33,3 @@ make link-check
 # Publishing
 
 This repository includes a GitHub Actions workflow ([`.github/workflows/publish.yml`](.github/workflows/publish.yml)) for publishing to GitHub Pages when merging to `main`.
-
-The site will eventually be served from <https://user-guide.developer-experience.justice.gov.uk/>. Until DNS and the GitHub Pages custom domain are configured, `host` in [`config/tech-docs.yml`](config/tech-docs.yml) uses the default GitHub Pages URL. Update `host` when the custom domain is live.
